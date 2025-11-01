@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stage 1 | The Letter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>오래된 편지 <span class="tag">Stage 1</span></h1>
+    <p>
+      밤은 아주 <b>a</b>wkward하게 길었고, 책상 위 잉크는 <b>p</b>aper 위로 번졌다. 
+      나무 서랍을 여니 오래된 <b>p</b>ocket 노트가 나왔다.
+      표지에는 낡은 <b>l</b>eaf 문양 하나와, 거의 지워진 <b>e</b>cho 같은 낙서가 희미했다.
+    </p>
+    <p>굵은 알파벳만 이어 붙이면 정답이 나타난다.</p>
+    <input id="answer" type="text" placeholder="정답을 입력해 (예: apple)">
+    <button onclick="check()">확인</button>
+  </div>
+
+  <script>
+    function check() {
+      const ans = document.getElementById('answer').value.toLowerCase().trim();
+      if (ans === 'apple') {
+        window.location.href = 'stage2.html';
+      } else {
+        alert('틀렸습니다!');
+      }
+    }
+  </script>
+</body>
+</html>
